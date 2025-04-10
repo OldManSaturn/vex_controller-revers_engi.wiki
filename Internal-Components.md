@@ -14,16 +14,10 @@ LPC2468 is an ARM7-based microcontroller from NXP.
 
 It features:
 
-ARM7TDMI-S core
-
-Up to 512 KB flash and 98 KB RAM
-
-Ethernet MAC
-
-USB 2.0 device/host/OTG
-
-External memory controller (supports SDRAM, SRAM, Flash, etc.)
-
-LCD controller
-
-FET180 likely refers to the package type: LQFP180 (180-pin Low-Profile Quad Flat Package).
+-ARM7TDMI-S core
+-Up to 512 KB flash and 98 KB RAM
+-Ethernet MAC
+-USB 2.0 device/host/OTG
+-External memory controller (supports SDRAM, SRAM, Flash, etc.)
+-LCD controller
+-FET180 likely refers to the package type: LQFP180 (180-pin Low-Profile Quad Flat Package).
