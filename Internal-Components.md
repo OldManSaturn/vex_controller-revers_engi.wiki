@@ -23,4 +23,5 @@ It features:
 * FET180 likely refers to the package type: LQFP180 (180-pin Low-Profile Quad Flat Package).
 
 A set of JTAG headers are visible just to the left of the microcontroller
+
 ![JTAG headers for the microcontroller](https://github.com/OldManSaturn/vex_controller-revers_engi/blob/main/JTAG_headers.png)
