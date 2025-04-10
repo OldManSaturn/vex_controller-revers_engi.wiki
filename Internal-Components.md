@@ -26,4 +26,4 @@ _**A set of debugging/programming headers are visible just to the left of the mi
 
 ![JTAG headers for the microcontroller](https://github.com/OldManSaturn/vex_controller-revers_engi/blob/main/JTAG_headers.png)
 
-The 2x5 layout is a standard, often used pin layout for **JTAG**, **SWD**, or **UART **access
+* The 2x5 layout is a standard, often used pin layout for **JTAG**, **SWD**, or **UART** access
